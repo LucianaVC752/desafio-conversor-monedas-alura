@@ -1,0 +1,28 @@
+[
+  {
+    "result": "success",
+    "documentation": "https://www.exchangerate-api.com/docs",
+    "terms_of_use": "https://www.exchangerate-api.com/terms",
+    "time_last_update_unix": 1772409602,
+    "time_last_update_utc": "Mon, 02 Mar 2026 00:00:02 +0000",
+    "time_next_update_unix": 1772496002,
+    "time_next_update_utc": "Tue, 03 Mar 2026 00:00:02 +0000",
+    "base_code": "AZN",
+    "target_code": "COP",
+    "conversion_rate": 2203.5963,
+    "conversion_result": 50682.7149
+  },
+  {
+    "result": "success",
+    "documentation": "https://www.exchangerate-api.com/docs",
+    "terms_of_use": "https://www.exchangerate-api.com/terms",
+    "time_last_update_unix": 1772409602,
+    "time_last_update_utc": "Mon, 02 Mar 2026 00:00:02 +0000",
+    "time_next_update_unix": 1772496002,
+    "time_next_update_utc": "Tue, 03 Mar 2026 00:00:02 +0000",
+    "base_code": "ARS",
+    "target_code": "COP",
+    "conversion_rate": 2.5783,
+    "conversion_result": 515660.0
+  }
+]
